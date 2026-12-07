@@ -1,4 +1,4 @@
-larp (release build) for GTA VI, Xbox Series files.
+Parrot Launcher (release build) for Xbox Series files.
 
 1. configure.cmd   once: asks for the game's folder (the one with game_scarlett_master.exe),
                    the output size and the add-ons you own, and offers to download DLSS,
