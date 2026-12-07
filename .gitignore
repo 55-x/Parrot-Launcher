@@ -1,0 +1,5 @@
+# Runtime output and the program/third-party libraries (not part of this commit)
+bin/
+cache/
+data/
+logs/
